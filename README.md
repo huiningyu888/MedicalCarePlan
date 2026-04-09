@@ -23,6 +23,7 @@ A web-based application that allows medical assistants to input patient data thr
 
 ## 2. Functional Requirements
 
+
 ### 2.1 Data Input — Web Form
 
 The form collects the following fields:
